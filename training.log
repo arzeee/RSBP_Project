@@ -1,0 +1,545 @@
+2025-10-06 08:28:14,645 [INFO] Info: Logging setup complete
+2025-10-06 08:28:14,646 [WARNING] Warning: This is a test warning
+2025-10-06 08:28:14,665 [INFO] Starting main process
+2025-10-06 08:28:14,666 [INFO] Defining model config manually...
+2025-10-06 08:28:14,666 [INFO] Using manual config: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-06 08:28:14,901 [INFO] New model initialized on cuda. Ready for training from scratch.
+2025-10-06 08:28:14,902 [INFO] Loading all training data...
+2025-10-06 08:28:15,208 [INFO] Training data loaded, time steps: 36
+2025-10-06 08:28:15,208 [INFO] Computing normalization stats from the loaded training data...
+2025-10-06 08:28:16,501 [INFO] Normalization stats computed successfully.
+2025-10-06 08:28:16,503 [INFO] Loading validation data...
+2025-10-06 08:28:16,510 [INFO] Validation data loaded, time steps: 8
+2025-10-06 08:28:16,511 [INFO] Creating PyTorch datasets...
+2025-10-06 08:28:16,623 [INFO] Training dataset size: 29 samples
+2025-10-06 08:28:16,624 [INFO] Validation dataset size: 1 samples
+2025-10-06 08:28:16,625 [INFO] DataLoaders created.
+2025-10-06 08:28:16,625 [INFO] Starting training
+2025-10-06 08:28:17,410 [INFO] Epoch 1, Batch 0/15
+2025-10-06 08:28:17,744 [INFO] Epoch 1, Validation Batch 0/15
+2025-10-06 08:28:17,930 [INFO] Saved best model
+2025-10-06 08:28:17,931 [INFO] Epoch 1/5 completed in 0.53 seconds
+2025-10-06 08:28:17,931 [INFO] Train Loss: 0.0571, Val Loss: 0.0373
+2025-10-06 08:28:17,932 [INFO] Memory usage: 83.3%
+2025-10-06 08:28:17,933 [INFO] GPU memory allocated: 432.60 MB
+2025-10-06 08:28:17,937 [INFO] Epoch 2, Batch 0/15
+2025-10-06 08:28:18,086 [INFO] Epoch 2, Validation Batch 0/15
+2025-10-06 08:28:18,255 [INFO] Saved best model
+2025-10-06 08:28:18,256 [INFO] Epoch 2/5 completed in 0.32 seconds
+2025-10-06 08:28:18,257 [INFO] Train Loss: 0.0399, Val Loss: 0.0283
+2025-10-06 08:28:18,258 [INFO] Memory usage: 84.0%
+2025-10-06 08:28:18,258 [INFO] GPU memory allocated: 432.60 MB
+2025-10-06 08:28:18,260 [INFO] Epoch 3, Batch 0/15
+2025-10-06 08:28:18,409 [INFO] Epoch 3, Validation Batch 0/15
+2025-10-06 08:28:18,571 [INFO] Saved best model
+2025-10-06 08:28:18,572 [INFO] Epoch 3/5 completed in 0.31 seconds
+2025-10-06 08:28:18,573 [INFO] Train Loss: 0.0249, Val Loss: 0.0231
+2025-10-06 08:28:18,574 [INFO] Memory usage: 84.6%
+2025-10-06 08:28:18,574 [INFO] GPU memory allocated: 432.60 MB
+2025-10-06 08:28:18,576 [INFO] Epoch 4, Batch 0/15
+2025-10-06 08:28:18,726 [INFO] Epoch 4, Validation Batch 0/15
+2025-10-06 08:28:18,890 [INFO] Saved best model
+2025-10-06 08:28:18,891 [INFO] Epoch 4/5 completed in 0.32 seconds
+2025-10-06 08:28:18,892 [INFO] Train Loss: 0.0170, Val Loss: 0.0222
+2025-10-06 08:28:18,893 [INFO] Memory usage: 85.0%
+2025-10-06 08:28:18,894 [INFO] GPU memory allocated: 432.60 MB
+2025-10-06 08:28:18,896 [INFO] Epoch 5, Batch 0/15
+2025-10-06 08:28:19,045 [INFO] Epoch 5, Validation Batch 0/15
+2025-10-06 08:28:19,205 [INFO] Saved best model
+2025-10-06 08:28:19,206 [INFO] Epoch 5/5 completed in 0.31 seconds
+2025-10-06 08:28:19,207 [INFO] Train Loss: 0.0139, Val Loss: 0.0198
+2025-10-06 08:28:19,207 [INFO] Memory usage: 85.4%
+2025-10-06 08:28:19,208 [INFO] GPU memory allocated: 432.60 MB
+2025-10-06 08:28:19,210 [INFO] Training completed in 2.58 seconds
+2025-10-06 08:28:19,210 [INFO] Clearing memory after training...
+2025-10-06 08:28:19,467 [INFO] Final model saved to output/new/final_model_lstm_6i_1o.pth
+2025-10-06 08:28:19,468 [INFO] Starting testing on file: combined_dataset_2019-01-07.nc
+2025-10-06 08:28:19,549 [INFO] Metrics saved to output/new/test_metrics.json
+2025-10-06 08:28:19,550 [INFO] Final Test Performance Metrics:
+2025-10-06 08:28:19,551 [INFO]  - water_u: {'RMSE': np.float32(0.15684953), 'MAE': np.float32(0.10383249), 'MAPE': np.float32(320099.62), 'sRMSE': np.float32(0.66642165), 'Bias': np.float32(-0.005220939), 'R2': np.float32(0.55587846)}
+2025-10-06 08:28:19,552 [INFO]  - water_v: {'RMSE': np.float32(0.15841681), 'MAE': np.float32(0.10786106), 'MAPE': np.float32(326025.62), 'sRMSE': np.float32(0.9468435), 'Bias': np.float32(-0.036514826), 'R2': np.float32(0.10347664)}
+2025-10-06 08:28:19,554 [INFO] Main process completed in 4.89 seconds
+2025-10-06 08:29:46,413 [INFO] Info: Logging setup complete
+2025-10-06 08:29:46,413 [WARNING] Warning: This is a test warning
+2025-10-06 08:29:46,415 [INFO] Starting main process
+2025-10-06 08:29:46,416 [INFO] Defining model config manually...
+2025-10-06 08:29:46,416 [INFO] Using manual config: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-06 08:29:46,608 [INFO] New model initialized on cuda. Ready for training from scratch.
+2025-10-06 08:29:46,609 [INFO] Loading all training data...
+2025-10-06 08:29:46,660 [INFO] Training data loaded, time steps: 36
+2025-10-06 08:29:46,661 [INFO] Computing normalization stats from the loaded training data...
+2025-10-06 08:29:48,141 [INFO] Normalization stats computed successfully.
+2025-10-06 08:29:48,141 [INFO] Loading validation data...
+2025-10-06 08:29:48,151 [INFO] Validation data loaded, time steps: 8
+2025-10-06 08:29:48,152 [INFO] Creating PyTorch datasets...
+2025-10-06 08:29:48,277 [INFO] Training dataset size: 29 samples
+2025-10-06 08:29:48,278 [INFO] Validation dataset size: 1 samples
+2025-10-06 08:29:48,281 [INFO] DataLoaders created.
+2025-10-06 08:29:48,281 [INFO] Starting training
+2025-10-06 08:29:48,285 [INFO] Epoch 1, Batch 0/15
+2025-10-06 08:29:48,702 [INFO] Epoch 1, Validation Batch 0/15
+2025-10-06 08:29:48,896 [INFO] Saved best model
+2025-10-06 08:29:48,897 [INFO] Epoch 1/50 completed in 0.61 seconds
+2025-10-06 08:29:48,898 [INFO] Train Loss: 0.0576, Val Loss: 0.0377
+2025-10-06 08:29:48,899 [INFO] Memory usage: 89.2%
+2025-10-06 08:29:48,900 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:29:48,902 [INFO] Epoch 2, Batch 0/15
+2025-10-06 08:29:49,076 [INFO] Epoch 2, Validation Batch 0/15
+2025-10-06 08:29:49,227 [INFO] Saved best model
+2025-10-06 08:29:49,228 [INFO] Epoch 2/50 completed in 0.33 seconds
+2025-10-06 08:29:49,228 [INFO] Train Loss: 0.0398, Val Loss: 0.0268
+2025-10-06 08:29:49,230 [INFO] Memory usage: 89.2%
+2025-10-06 08:29:49,231 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:29:49,233 [INFO] Epoch 3, Batch 0/15
+2025-10-06 08:29:49,393 [INFO] Epoch 3, Validation Batch 0/15
+2025-10-06 08:29:49,550 [INFO] Saved best model
+2025-10-06 08:29:49,551 [INFO] Epoch 3/50 completed in 0.32 seconds
+2025-10-06 08:29:49,551 [INFO] Train Loss: 0.0230, Val Loss: 0.0218
+2025-10-06 08:29:49,552 [INFO] Memory usage: 89.2%
+2025-10-06 08:29:49,553 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:29:49,554 [INFO] Epoch 4, Batch 0/15
+2025-10-06 08:29:49,730 [INFO] Epoch 4, Validation Batch 0/15
+2025-10-06 08:29:49,886 [INFO] Saved best model
+2025-10-06 08:29:49,887 [INFO] Epoch 4/50 completed in 0.33 seconds
+2025-10-06 08:29:49,888 [INFO] Train Loss: 0.0164, Val Loss: 0.0208
+2025-10-06 08:29:49,889 [INFO] Memory usage: 89.0%
+2025-10-06 08:29:49,889 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:29:49,891 [INFO] Epoch 5, Batch 0/15
+2025-10-06 08:29:50,051 [INFO] Epoch 5, Validation Batch 0/15
+2025-10-06 08:29:50,053 [INFO] Epoch 5/50 completed in 0.16 seconds
+2025-10-06 08:29:50,054 [INFO] Train Loss: 0.0139, Val Loss: 0.0220
+2025-10-06 08:29:50,054 [INFO] Memory usage: 89.0%
+2025-10-06 08:29:50,055 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:29:50,057 [INFO] Epoch 6, Batch 0/15
+2025-10-06 08:29:50,217 [INFO] Epoch 6, Validation Batch 0/15
+2025-10-06 08:29:50,219 [INFO] Epoch 6/50 completed in 0.16 seconds
+2025-10-06 08:29:50,220 [INFO] Train Loss: 0.0133, Val Loss: 0.0233
+2025-10-06 08:29:50,221 [INFO] Memory usage: 88.5%
+2025-10-06 08:29:50,222 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:29:50,223 [INFO] Epoch 7, Batch 0/15
+2025-10-06 08:29:50,366 [INFO] Epoch 7, Validation Batch 0/15
+2025-10-06 08:29:50,368 [INFO] Early stopping at epoch 7
+2025-10-06 08:29:50,368 [INFO] Training completed in 2.09 seconds
+2025-10-06 08:29:50,369 [INFO] Clearing memory after training...
+2025-10-06 08:29:50,633 [INFO] Final model saved to output/new/final_model_lstm_6i_1o.pth
+2025-10-06 08:29:50,634 [INFO] Starting testing on file: combined_dataset_2019-01-07.nc
+2025-10-06 08:29:50,715 [INFO] Metrics saved to output/new/test_metrics.json
+2025-10-06 08:29:50,715 [INFO] Final Test Performance Metrics:
+2025-10-06 08:29:50,716 [INFO]  - water_u: {'RMSE': np.float32(0.15393566), 'MAE': np.float32(0.10393124), 'MAPE': np.float32(270338.6), 'sRMSE': np.float32(0.6540412), 'Bias': np.float32(0.0133069055), 'R2': np.float32(0.5722265)}
+2025-10-06 08:29:50,716 [INFO]  - water_v: {'RMSE': np.float32(0.16407886), 'MAE': np.float32(0.11140695), 'MAPE': np.float32(283283.44), 'sRMSE': np.float32(0.9806851), 'Bias': np.float32(-0.04008776), 'R2': np.float32(0.03824526)}
+2025-10-06 08:29:50,719 [INFO] Main process completed in 4.30 seconds
+2025-10-06 08:30:09,669 [INFO] Info: Logging setup complete
+2025-10-06 08:30:09,670 [WARNING] Warning: This is a test warning
+2025-10-06 08:30:09,673 [INFO] Starting main process
+2025-10-06 08:30:09,673 [INFO] Defining model config manually...
+2025-10-06 08:30:09,674 [INFO] Using manual config: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-06 08:30:09,846 [INFO] New model initialized on cuda. Ready for training from scratch.
+2025-10-06 08:30:09,847 [INFO] Loading all training data...
+2025-10-06 08:30:09,895 [INFO] Training data loaded, time steps: 36
+2025-10-06 08:30:09,895 [INFO] Computing normalization stats from the loaded training data...
+2025-10-06 08:30:11,543 [INFO] Normalization stats computed successfully.
+2025-10-06 08:30:11,543 [INFO] Loading validation data...
+2025-10-06 08:30:11,553 [INFO] Validation data loaded, time steps: 8
+2025-10-06 08:30:11,554 [INFO] Creating PyTorch datasets...
+2025-10-06 08:30:11,681 [INFO] Training dataset size: 29 samples
+2025-10-06 08:30:11,682 [INFO] Validation dataset size: 1 samples
+2025-10-06 08:30:11,684 [INFO] DataLoaders created.
+2025-10-06 08:30:11,685 [INFO] Starting training
+2025-10-06 08:30:11,688 [INFO] Epoch 1, Batch 0/15
+2025-10-06 08:30:12,092 [INFO] Epoch 1, Validation Batch 0/15
+2025-10-06 08:30:12,252 [INFO] Saved best model
+2025-10-06 08:30:12,253 [INFO] Epoch 1/100 completed in 0.57 seconds
+2025-10-06 08:30:12,253 [INFO] Train Loss: 0.0574, Val Loss: 0.0373
+2025-10-06 08:30:12,254 [INFO] Memory usage: 88.7%
+2025-10-06 08:30:12,255 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:12,257 [INFO] Epoch 2, Batch 0/15
+2025-10-06 08:30:12,412 [INFO] Epoch 2, Validation Batch 0/15
+2025-10-06 08:30:12,547 [INFO] Saved best model
+2025-10-06 08:30:12,548 [INFO] Epoch 2/100 completed in 0.29 seconds
+2025-10-06 08:30:12,549 [INFO] Train Loss: 0.0392, Val Loss: 0.0272
+2025-10-06 08:30:12,549 [INFO] Memory usage: 88.8%
+2025-10-06 08:30:12,550 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:12,551 [INFO] Epoch 3, Batch 0/15
+2025-10-06 08:30:12,732 [INFO] Epoch 3, Validation Batch 0/15
+2025-10-06 08:30:12,877 [INFO] Saved best model
+2025-10-06 08:30:12,879 [INFO] Epoch 3/100 completed in 0.33 seconds
+2025-10-06 08:30:12,879 [INFO] Train Loss: 0.0236, Val Loss: 0.0256
+2025-10-06 08:30:12,880 [INFO] Memory usage: 88.8%
+2025-10-06 08:30:12,880 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:12,882 [INFO] Epoch 4, Batch 0/15
+2025-10-06 08:30:13,051 [INFO] Epoch 4, Validation Batch 0/15
+2025-10-06 08:30:13,201 [INFO] Saved best model
+2025-10-06 08:30:13,201 [INFO] Epoch 4/100 completed in 0.32 seconds
+2025-10-06 08:30:13,203 [INFO] Train Loss: 0.0163, Val Loss: 0.0236
+2025-10-06 08:30:13,204 [INFO] Memory usage: 88.9%
+2025-10-06 08:30:13,204 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:13,205 [INFO] Epoch 5, Batch 0/15
+2025-10-06 08:30:13,351 [INFO] Epoch 5, Validation Batch 0/15
+2025-10-06 08:30:13,353 [INFO] Epoch 5/100 completed in 0.15 seconds
+2025-10-06 08:30:13,353 [INFO] Train Loss: 0.0136, Val Loss: 0.0246
+2025-10-06 08:30:13,354 [INFO] Memory usage: 88.9%
+2025-10-06 08:30:13,355 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:13,356 [INFO] Epoch 6, Batch 0/15
+2025-10-06 08:30:13,496 [INFO] Epoch 6, Validation Batch 0/15
+2025-10-06 08:30:13,639 [INFO] Saved best model
+2025-10-06 08:30:13,640 [INFO] Epoch 6/100 completed in 0.28 seconds
+2025-10-06 08:30:13,641 [INFO] Train Loss: 0.0126, Val Loss: 0.0222
+2025-10-06 08:30:13,642 [INFO] Memory usage: 88.7%
+2025-10-06 08:30:13,642 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:13,644 [INFO] Epoch 7, Batch 0/15
+2025-10-06 08:30:13,784 [INFO] Epoch 7, Validation Batch 0/15
+2025-10-06 08:30:13,919 [INFO] Saved best model
+2025-10-06 08:30:13,919 [INFO] Epoch 7/100 completed in 0.28 seconds
+2025-10-06 08:30:13,920 [INFO] Train Loss: 0.0120, Val Loss: 0.0214
+2025-10-06 08:30:13,921 [INFO] Memory usage: 88.7%
+2025-10-06 08:30:13,922 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:13,923 [INFO] Epoch 8, Batch 0/15
+2025-10-06 08:30:14,062 [INFO] Epoch 8, Validation Batch 0/15
+2025-10-06 08:30:14,064 [INFO] Epoch 8/100 completed in 0.14 seconds
+2025-10-06 08:30:14,065 [INFO] Train Loss: 0.0120, Val Loss: 0.0220
+2025-10-06 08:30:14,065 [INFO] Memory usage: 88.7%
+2025-10-06 08:30:14,066 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:14,067 [INFO] Epoch 9, Batch 0/15
+2025-10-06 08:30:14,207 [INFO] Epoch 9, Validation Batch 0/15
+2025-10-06 08:30:14,209 [INFO] Epoch 9/100 completed in 0.14 seconds
+2025-10-06 08:30:14,209 [INFO] Train Loss: 0.0115, Val Loss: 0.0229
+2025-10-06 08:30:14,210 [INFO] Memory usage: 88.7%
+2025-10-06 08:30:14,210 [INFO] GPU memory allocated: 432.10 MB
+2025-10-06 08:30:14,211 [INFO] Epoch 10, Batch 0/15
+2025-10-06 08:30:14,349 [INFO] Epoch 10, Validation Batch 0/15
+2025-10-06 08:30:14,350 [INFO] Early stopping at epoch 10
+2025-10-06 08:30:14,351 [INFO] Training completed in 2.67 seconds
+2025-10-06 08:30:14,352 [INFO] Clearing memory after training...
+2025-10-06 08:30:14,605 [INFO] Final model saved to output/new/final_model_lstm_6i_1o.pth
+2025-10-06 08:30:14,606 [INFO] Starting testing on file: combined_dataset_2019-01-07.nc
+2025-10-06 08:30:14,686 [INFO] Metrics saved to output/new/test_metrics.json
+2025-10-06 08:30:14,687 [INFO] Final Test Performance Metrics:
+2025-10-06 08:30:14,687 [INFO]  - water_u: {'RMSE': np.float32(0.15460278), 'MAE': np.float32(0.10427494), 'MAPE': np.float32(192483.0), 'sRMSE': np.float32(0.65687567), 'Bias': np.float32(0.025162233), 'R2': np.float32(0.5685108)}
+2025-10-06 08:30:14,687 [INFO]  - water_v: {'RMSE': np.float32(0.168164), 'MAE': np.float32(0.113395765), 'MAPE': np.float32(202560.4), 'sRMSE': np.float32(1.0051016), 'Bias': np.float32(-0.04116536), 'R2': np.float32(-0.010241389)}
+2025-10-06 08:30:14,689 [INFO] Main process completed in 5.02 seconds
+2025-10-11 10:45:12,036 [INFO] Info: Logging setup complete
+2025-10-11 10:45:12,037 [WARNING] Warning: This is a test warning
+2025-10-11 10:45:14,829 [INFO] Starting main process
+2025-10-11 10:45:14,829 [INFO] Loading model and config
+2025-10-11 10:45:14,830 [ERROR] Error loading config: [Errno 2] No such file or directory: '/kaggle/input/marine-debris-lstm-hyperparameter-optuna/model_config_lstm_20i_1o.json'
+2025-10-11 10:49:17,127 [INFO] Starting main process
+2025-10-11 10:49:17,127 [INFO] --- STAGE 1: Manual Hyperparameter Tuning ---
+2025-10-11 10:49:17,127 [INFO] Loading data for hyperparameter tuning (first 3 months of 2019)
+2025-10-11 10:49:17,139 [ERROR] Error loading data for tuning: found the following matches with the input file in xarray's IO backends: ['netcdf4', 'h5netcdf', 'scipy']. But their dependencies may not be installed, see:
+https://docs.xarray.dev/en/stable/user-guide/io.html 
+https://docs.xarray.dev/en/stable/getting-started-guide/installing.html
+2025-10-11 10:50:15,221 [INFO] Starting main process
+2025-10-11 10:50:15,221 [INFO] --- STAGE 1: Manual Hyperparameter Tuning ---
+2025-10-11 10:50:15,221 [INFO] Loading data for hyperparameter tuning (first 3 months of 2019)
+2025-10-11 10:50:15,498 [ERROR] Error loading data for tuning: [Errno 2] No such file or directory: 'C:\\Users\\user\\KULIAH\\Semester 5\\RSBP\\hycom-utils\\dataset\\merged\\merged_data_2019-01.nc'
+2025-10-11 10:52:16,524 [INFO] Starting main process
+2025-10-11 10:52:16,525 [INFO] --- STAGE 1: Manual Hyperparameter Tuning ---
+2025-10-11 10:52:16,525 [INFO] Loading data for hyperparameter tuning (first 3 months of 2019)
+2025-10-11 10:53:10,920 [ERROR] Error loading data for tuning: all input arrays must have the same shape
+2025-10-11 10:56:33,334 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 10:56:33,334 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 10:56:33,334 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 10:56:33,464 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 10:56:41,508 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 10:59:15,796 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 10:59:15,796 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 10:59:15,796 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 10:59:15,866 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 10:59:23,850 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 10:59:24,014 [INFO] Processing and interpolating features...
+2025-10-11 11:00:38,215 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:00:38,216 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:00:38,216 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:00:38,283 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:00:46,272 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:00:46,435 [INFO] Processing features: Selecting surface level and interpolating...
+2025-10-11 11:00:46,446 [INFO]    - Selecting surface level (depth=0) for 'salinity'...
+2025-10-11 11:00:46,472 [INFO]    - Interpolating 'salinity' to match target grid...
+2025-10-11 11:01:29,370 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:01:29,370 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:01:29,370 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:01:29,472 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:01:37,276 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:01:37,437 [INFO] Processing features: Selecting surface level and interpolating...
+2025-10-11 11:01:37,448 [INFO]    - Selecting surface level (depth=0) for 'salinity'...
+2025-10-11 11:01:37,449 [INFO]    - Interpolating 'salinity' to match target grid...
+2025-10-11 11:01:41,453 [INFO]    - Selecting surface level (depth=0) for 'water_temp'...
+2025-10-11 11:01:41,453 [INFO]    - Interpolating 'water_temp' to match target grid...
+2025-10-11 11:01:41,588 [INFO]    - Selecting surface level (depth=0) for 'water_u'...
+2025-10-11 11:01:41,588 [INFO]    - Interpolating 'water_u' to match target grid...
+2025-10-11 11:01:41,733 [INFO]    - Selecting surface level (depth=0) for 'water_v'...
+2025-10-11 11:01:41,734 [INFO]    - Interpolating 'water_v' to match target grid...
+2025-10-11 11:03:23,411 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:03:23,411 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:03:23,411 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:03:23,479 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:03:31,198 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:03:31,370 [INFO] Processing features: Selecting surface level and interpolating...
+2025-10-11 11:03:31,371 [INFO]    - Grid for 'surf_el' matches target. No interpolation needed.
+2025-10-11 11:03:31,380 [INFO]      -> Final shape for 'surf_el': (209, 128, 78)
+2025-10-11 11:03:31,381 [INFO]    - Selecting surface level (depth=0) for 'salinity'...
+2025-10-11 11:03:31,382 [INFO]    - Grid for 'salinity' matches target. No interpolation needed.
+2025-10-11 11:03:31,390 [INFO]      -> Final shape for 'salinity': (209, 128, 78)
+2025-10-11 11:03:31,391 [INFO]    - Selecting surface level (depth=0) for 'water_temp'...
+2025-10-11 11:03:31,391 [INFO]    - Grid for 'water_temp' matches target. No interpolation needed.
+2025-10-11 11:03:31,400 [INFO]      -> Final shape for 'water_temp': (209, 128, 78)
+2025-10-11 11:03:31,401 [INFO]    - Selecting surface level (depth=0) for 'water_u'...
+2025-10-11 11:03:31,401 [INFO]    - Grid for 'water_u' matches target. No interpolation needed.
+2025-10-11 11:03:31,411 [INFO]      -> Final shape for 'water_u': (209, 128, 78)
+2025-10-11 11:03:31,411 [INFO]    - Selecting surface level (depth=0) for 'water_v'...
+2025-10-11 11:03:31,412 [INFO]    - Grid for 'water_v' matches target. No interpolation needed.
+2025-10-11 11:03:31,421 [INFO]      -> Final shape for 'water_v': (209, 128, 78)
+2025-10-11 11:04:57,361 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:04:57,361 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:04:57,361 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:04:57,435 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:05:05,427 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:05:05,595 [INFO] Processing features: Standardizing coords, selecting surface, and interpolating...
+2025-10-11 11:05:05,596 [INFO]    - Grid for 'surf_el' matches target. No interpolation needed.
+2025-10-11 11:05:05,605 [INFO]      -> Final shape for 'surf_el': (209, 128, 78)
+2025-10-11 11:05:05,605 [INFO]    - Selecting surface level (depth=0) for 'salinity'...
+2025-10-11 11:05:05,607 [INFO]    - Grid for 'salinity' matches target. No interpolation needed.
+2025-10-11 11:05:05,616 [INFO]      -> Final shape for 'salinity': (209, 128, 78)
+2025-10-11 11:05:05,616 [INFO]    - Selecting surface level (depth=0) for 'water_temp'...
+2025-10-11 11:05:05,616 [INFO]    - Grid for 'water_temp' matches target. No interpolation needed.
+2025-10-11 11:05:05,626 [INFO]      -> Final shape for 'water_temp': (209, 128, 78)
+2025-10-11 11:05:05,626 [INFO]    - Selecting surface level (depth=0) for 'water_u'...
+2025-10-11 11:05:05,627 [INFO]    - Grid for 'water_u' matches target. No interpolation needed.
+2025-10-11 11:05:05,636 [INFO]      -> Final shape for 'water_u': (209, 128, 78)
+2025-10-11 11:05:05,636 [INFO]    - Selecting surface level (depth=0) for 'water_v'...
+2025-10-11 11:05:05,637 [INFO]    - Grid for 'water_v' matches target. No interpolation needed.
+2025-10-11 11:05:05,646 [INFO]      -> Final shape for 'water_v': (209, 128, 78)
+2025-10-11 11:05:05,647 [INFO]    - Standardizing coordinate names for 'tp': {'latitude': 'lat', 'longitude': 'lon'}
+2025-10-11 11:05:05,647 [INFO]    - Interpolating 'tp' to match target grid...
+2025-10-11 11:05:06,045 [INFO]      -> Final shape for 'tp': (744, 128, 78)
+2025-10-11 11:05:06,047 [INFO]    - Standardizing coordinate names for 'u10': {'latitude': 'lat', 'longitude': 'lon'}
+2025-10-11 11:05:06,048 [INFO]    - Interpolating 'u10' to match target grid...
+2025-10-11 11:05:06,248 [INFO]      -> Final shape for 'u10': (744, 128, 78)
+2025-10-11 11:05:06,250 [INFO]    - Standardizing coordinate names for 'v10': {'latitude': 'lat', 'longitude': 'lon'}
+2025-10-11 11:05:06,251 [INFO]    - Interpolating 'v10' to match target grid...
+2025-10-11 11:05:06,459 [INFO]      -> Final shape for 'v10': (744, 128, 78)
+2025-10-11 11:06:13,874 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:06:13,874 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:06:13,874 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:06:13,943 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:06:21,763 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:06:21,941 [INFO] Processing features: Aligning all dimensions (time, space, depth)...
+2025-10-11 11:06:21,956 [INFO]      -> Final aligned shape for 'surf_el': (209, 128, 78)
+2025-10-11 11:06:21,957 [INFO]    - Selecting surface level (depth=0) for 'salinity'
+2025-10-11 11:06:21,971 [INFO]      -> Final aligned shape for 'salinity': (209, 128, 78)
+2025-10-11 11:06:21,972 [INFO]    - Selecting surface level (depth=0) for 'water_temp'
+2025-10-11 11:06:21,988 [INFO]      -> Final aligned shape for 'water_temp': (209, 128, 78)
+2025-10-11 11:06:21,988 [INFO]    - Selecting surface level (depth=0) for 'water_u'
+2025-10-11 11:06:22,005 [INFO]      -> Final aligned shape for 'water_u': (209, 128, 78)
+2025-10-11 11:06:22,005 [INFO]    - Selecting surface level (depth=0) for 'water_v'
+2025-10-11 11:06:22,021 [INFO]      -> Final aligned shape for 'water_v': (209, 128, 78)
+2025-10-11 11:06:22,021 [INFO]    - Standardizing coordinate names for 'tp'
+2025-10-11 11:06:22,135 [INFO]      -> Final aligned shape for 'tp': (744, 128, 78)
+2025-10-11 11:06:22,135 [INFO]    - Standardizing coordinate names for 'u10'
+2025-10-11 11:06:22,210 [INFO]      -> Final aligned shape for 'u10': (744, 128, 78)
+2025-10-11 11:06:22,210 [INFO]    - Standardizing coordinate names for 'v10'
+2025-10-11 11:06:22,282 [INFO]      -> Final aligned shape for 'v10': (744, 128, 78)
+2025-10-11 11:07:37,955 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:07:37,955 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:07:37,955 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:07:38,027 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:07:45,875 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:07:46,042 [INFO] Processing features: Explicitly aligning time and space dimensions...
+2025-10-11 11:07:46,332 [INFO]      -> Final aligned shape for 'surf_el': (209, 128, 78)
+2025-10-11 11:07:46,332 [INFO]    - Selecting surface level (depth=0) for 'salinity'
+2025-10-11 11:07:46,433 [INFO]      -> Final aligned shape for 'salinity': (209, 128, 78)
+2025-10-11 11:07:46,433 [INFO]    - Selecting surface level (depth=0) for 'water_temp'
+2025-10-11 11:07:46,531 [INFO]      -> Final aligned shape for 'water_temp': (209, 128, 78)
+2025-10-11 11:07:46,531 [INFO]    - Selecting surface level (depth=0) for 'water_u'
+2025-10-11 11:07:46,632 [INFO]      -> Final aligned shape for 'water_u': (209, 128, 78)
+2025-10-11 11:07:46,632 [INFO]    - Selecting surface level (depth=0) for 'water_v'
+2025-10-11 11:07:46,731 [INFO]      -> Final aligned shape for 'water_v': (209, 128, 78)
+2025-10-11 11:07:46,731 [INFO]    - Standardizing coordinate names for 'tp'
+2025-10-11 11:07:46,933 [INFO]      -> Final aligned shape for 'tp': (744, 128, 78)
+2025-10-11 11:07:46,935 [INFO]    - Standardizing coordinate names for 'u10'
+2025-10-11 11:07:47,138 [INFO]      -> Final aligned shape for 'u10': (744, 128, 78)
+2025-10-11 11:07:47,138 [INFO]    - Standardizing coordinate names for 'v10'
+2025-10-11 11:07:47,339 [INFO]      -> Final aligned shape for 'v10': (744, 128, 78)
+2025-10-11 11:08:55,480 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:08:55,480 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:08:55,480 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:08:55,551 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:09:03,347 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:09:03,518 [INFO] Processing features with separate logic for HYCOM and ERA5...
+2025-10-11 11:09:03,518 [INFO]    -> Processing HYCOM variable: 'surf_el'
+2025-10-11 11:09:03,527 [INFO]      -> Final aligned shape for 'surf_el': (209, 128, 78)
+2025-10-11 11:09:03,527 [INFO]    -> Processing HYCOM variable: 'salinity'
+2025-10-11 11:09:03,538 [INFO]      -> Final aligned shape for 'salinity': (209, 128, 78)
+2025-10-11 11:09:03,538 [INFO]    -> Processing HYCOM variable: 'water_temp'
+2025-10-11 11:09:03,547 [INFO]      -> Final aligned shape for 'water_temp': (209, 128, 78)
+2025-10-11 11:09:03,547 [INFO]    -> Processing HYCOM variable: 'water_u'
+2025-10-11 11:09:03,558 [INFO]      -> Final aligned shape for 'water_u': (209, 128, 78)
+2025-10-11 11:09:03,559 [INFO]    -> Processing HYCOM variable: 'water_v'
+2025-10-11 11:09:03,568 [INFO]      -> Final aligned shape for 'water_v': (209, 128, 78)
+2025-10-11 11:09:03,568 [INFO]    -> Processing ERA5 variable: 'tp'
+2025-10-11 11:09:03,992 [INFO]      -> Final aligned shape for 'tp': (744, 128, 78)
+2025-10-11 11:09:03,994 [INFO]    -> Processing ERA5 variable: 'u10'
+2025-10-11 11:09:04,191 [INFO]      -> Final aligned shape for 'u10': (744, 128, 78)
+2025-10-11 11:09:04,194 [INFO]    -> Processing ERA5 variable: 'v10'
+2025-10-11 11:09:04,396 [INFO]      -> Final aligned shape for 'v10': (744, 128, 78)
+2025-10-11 11:10:13,389 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:10:13,390 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:10:13,390 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:10:13,465 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:10:21,471 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:10:21,638 [INFO] Processing features with explicit time/space alignment...
+2025-10-11 11:10:21,638 [INFO]    -> Processing HYCOM variable: 'surf_el'
+2025-10-11 11:10:21,647 [INFO]      -> Final aligned shape for 'surf_el': (209, 128, 78)
+2025-10-11 11:10:21,647 [INFO]    -> Processing HYCOM variable: 'salinity'
+2025-10-11 11:10:21,658 [INFO]      -> Final aligned shape for 'salinity': (209, 128, 78)
+2025-10-11 11:10:21,659 [INFO]    -> Processing HYCOM variable: 'water_temp'
+2025-10-11 11:10:21,668 [INFO]      -> Final aligned shape for 'water_temp': (209, 128, 78)
+2025-10-11 11:10:21,669 [INFO]    -> Processing HYCOM variable: 'water_u'
+2025-10-11 11:10:21,677 [INFO]      -> Final aligned shape for 'water_u': (209, 128, 78)
+2025-10-11 11:10:21,678 [INFO]    -> Processing HYCOM variable: 'water_v'
+2025-10-11 11:10:21,689 [INFO]      -> Final aligned shape for 'water_v': (209, 128, 78)
+2025-10-11 11:10:21,689 [INFO]    -> Processing ERA5 variable: 'tp'
+2025-10-11 11:10:21,690 [INFO]      - Aligning time dimension...
+2025-10-11 11:10:21,691 [INFO]      - Aligning spatial dimension...
+2025-10-11 11:10:22,085 [INFO]      -> Final aligned shape for 'tp': (744, 128, 78)
+2025-10-11 11:10:22,088 [INFO]    -> Processing ERA5 variable: 'u10'
+2025-10-11 11:10:22,088 [INFO]      - Aligning time dimension...
+2025-10-11 11:10:22,091 [INFO]      - Aligning spatial dimension...
+2025-10-11 11:10:22,291 [INFO]      -> Final aligned shape for 'u10': (744, 128, 78)
+2025-10-11 11:10:22,294 [INFO]    -> Processing ERA5 variable: 'v10'
+2025-10-11 11:10:22,294 [INFO]      - Aligning time dimension...
+2025-10-11 11:10:22,295 [INFO]      - Aligning spatial dimension...
+2025-10-11 11:10:22,494 [INFO]      -> Final aligned shape for 'v10': (744, 128, 78)
+2025-10-11 11:11:47,084 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:11:47,084 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:11:47,084 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:11:47,155 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:11:55,136 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:11:55,305 [INFO] Processing features using unified interpolation for all dimensions...
+2025-10-11 11:11:55,306 [INFO]    - Interpolating 'surf_el' to target grid...
+2025-10-11 11:11:55,631 [INFO]      -> Final aligned shape for 'surf_el': (209, 128, 78)
+2025-10-11 11:11:55,632 [INFO]    - Selecting surface level for 'salinity'
+2025-10-11 11:11:55,632 [INFO]    - Interpolating 'salinity' to target grid...
+2025-10-11 11:11:55,761 [INFO]      -> Final aligned shape for 'salinity': (209, 128, 78)
+2025-10-11 11:11:55,762 [INFO]    - Selecting surface level for 'water_temp'
+2025-10-11 11:11:55,762 [INFO]    - Interpolating 'water_temp' to target grid...
+2025-10-11 11:11:55,893 [INFO]      -> Final aligned shape for 'water_temp': (209, 128, 78)
+2025-10-11 11:11:55,894 [INFO]    - Selecting surface level for 'water_u'
+2025-10-11 11:11:55,894 [INFO]    - Interpolating 'water_u' to target grid...
+2025-10-11 11:11:56,026 [INFO]      -> Final aligned shape for 'water_u': (209, 128, 78)
+2025-10-11 11:11:56,026 [INFO]    - Selecting surface level for 'water_v'
+2025-10-11 11:11:56,027 [INFO]    - Interpolating 'water_v' to target grid...
+2025-10-11 11:11:56,157 [INFO]      -> Final aligned shape for 'water_v': (209, 128, 78)
+2025-10-11 11:11:56,158 [INFO]    - Standardizing coordinate names for 'tp'
+2025-10-11 11:11:56,158 [INFO]    - Interpolating 'tp' to target grid...
+2025-10-11 11:13:12,357 [INFO] Starting main process (Simplified for 3 months data)
+2025-10-11 11:13:12,357 [INFO] Using fixed hyperparameters: {'lr': 0.001, 'hidden_size': 128, 'lstm_layers': 2, 'dropout_rate': 0.3}
+2025-10-11 11:13:12,357 [INFO] --- STAGE 1: Loading Data ---
+2025-10-11 11:13:12,426 [INFO] Calculating normalization stats from training data (Jan 2019)
+2025-10-11 11:13:20,495 [INFO] 
+--- STAGE 2: Training and Validation ---
+2025-10-11 11:13:20,659 [INFO] Processing features using unified interpolation for all dimensions...
+2025-10-11 11:13:20,660 [INFO]    - Interpolating 'surf_el' to target grid...
+2025-10-11 11:13:20,982 [INFO]      -> Final aligned shape for 'surf_el': (209, 128, 78)
+2025-10-11 11:13:20,983 [INFO]    - Selecting surface level for 'salinity'
+2025-10-11 11:13:20,984 [INFO]    - Interpolating 'salinity' to target grid...
+2025-10-11 11:13:21,116 [INFO]      -> Final aligned shape for 'salinity': (209, 128, 78)
+2025-10-11 11:13:21,117 [INFO]    - Selecting surface level for 'water_temp'
+2025-10-11 11:13:21,117 [INFO]    - Interpolating 'water_temp' to target grid...
+2025-10-11 11:13:21,249 [INFO]      -> Final aligned shape for 'water_temp': (209, 128, 78)
+2025-10-11 11:13:21,249 [INFO]    - Selecting surface level for 'water_u'
+2025-10-11 11:13:21,249 [INFO]    - Interpolating 'water_u' to target grid...
+2025-10-11 11:13:21,382 [INFO]      -> Final aligned shape for 'water_u': (209, 128, 78)
+2025-10-11 11:13:21,382 [INFO]    - Selecting surface level for 'water_v'
+2025-10-11 11:13:21,383 [INFO]    - Interpolating 'water_v' to target grid...
+2025-10-11 11:13:21,513 [INFO]      -> Final aligned shape for 'water_v': (209, 128, 78)
+2025-10-11 11:13:21,514 [INFO]    - Standardizing coordinate names for 'tp'
+2025-10-11 11:13:21,515 [INFO]    - Interpolating 'tp' to target grid...
+2025-10-11 11:13:21,581 [INFO]      -> Final aligned shape for 'tp': (209, 128, 78)
+2025-10-11 11:13:21,581 [INFO]    - Standardizing coordinate names for 'u10'
+2025-10-11 11:13:21,581 [INFO]    - Interpolating 'u10' to target grid...
+2025-10-11 11:13:21,649 [INFO]      -> Final aligned shape for 'u10': (209, 128, 78)
+2025-10-11 11:13:21,650 [INFO]    - Standardizing coordinate names for 'v10'
+2025-10-11 11:13:21,650 [INFO]    - Interpolating 'v10' to target grid...
+2025-10-11 11:13:21,717 [INFO]      -> Final aligned shape for 'v10': (209, 128, 78)
+2025-10-11 11:13:22,776 [INFO] Processing features using unified interpolation for all dimensions...
+2025-10-11 11:13:22,778 [INFO]    - Interpolating 'surf_el' to target grid...
+2025-10-11 11:13:22,971 [INFO]      -> Final aligned shape for 'surf_el': (224, 128, 78)
+2025-10-11 11:13:22,971 [INFO]    - Selecting surface level for 'salinity'
+2025-10-11 11:13:22,971 [INFO]    - Interpolating 'salinity' to target grid...
+2025-10-11 11:13:23,418 [INFO]      -> Final aligned shape for 'salinity': (224, 128, 78)
+2025-10-11 11:13:23,419 [INFO]    - Selecting surface level for 'water_temp'
+2025-10-11 11:13:23,419 [INFO]    - Interpolating 'water_temp' to target grid...
+2025-10-11 11:13:23,942 [INFO]      -> Final aligned shape for 'water_temp': (224, 128, 78)
+2025-10-11 11:13:23,942 [INFO]    - Selecting surface level for 'water_u'
+2025-10-11 11:13:23,942 [INFO]    - Interpolating 'water_u' to target grid...
+2025-10-11 11:13:24,395 [INFO]      -> Final aligned shape for 'water_u': (224, 128, 78)
+2025-10-11 11:13:24,395 [INFO]    - Selecting surface level for 'water_v'
+2025-10-11 11:13:24,395 [INFO]    - Interpolating 'water_v' to target grid...
+2025-10-11 11:13:24,873 [INFO]      -> Final aligned shape for 'water_v': (224, 128, 78)
+2025-10-11 11:13:24,874 [INFO]    - Standardizing coordinate names for 'tp'
+2025-10-11 11:13:24,874 [INFO]    - Interpolating 'tp' to target grid...
+2025-10-11 11:13:24,992 [INFO]      -> Final aligned shape for 'tp': (224, 128, 78)
+2025-10-11 11:13:24,993 [INFO]    - Standardizing coordinate names for 'u10'
+2025-10-11 11:13:24,993 [INFO]    - Interpolating 'u10' to target grid...
+2025-10-11 11:13:25,074 [INFO]      -> Final aligned shape for 'u10': (224, 128, 78)
+2025-10-11 11:13:25,074 [INFO]    - Standardizing coordinate names for 'v10'
+2025-10-11 11:13:25,075 [INFO]    - Interpolating 'v10' to target grid...
+2025-10-11 11:13:25,156 [INFO]      -> Final aligned shape for 'v10': (224, 128, 78)
+2025-10-11 11:13:27,139 [INFO] Starting training with LR=0.001
+2025-10-11 11:13:35,432 [INFO] Epoch 1/5 | Train Loss: 0.0426, Val Loss: 0.0391
+2025-10-11 11:13:38,280 [INFO] Epoch 2/5 | Train Loss: 0.0244, Val Loss: 0.0399
+2025-10-11 11:13:41,130 [INFO] Epoch 3/5 | Train Loss: 0.0227, Val Loss: 0.0379
+2025-10-11 11:13:44,068 [INFO] Epoch 4/5 | Train Loss: 0.0220, Val Loss: 0.0405
+2025-10-11 11:13:46,958 [INFO] Epoch 5/5 | Train Loss: 0.0221, Val Loss: 0.0384
+2025-10-11 11:13:47,294 [INFO] Model training complete and saved as 'final_model_3months.pth'
+2025-10-11 11:13:47,734 [INFO] 
+--- STAGE 3: Testing on Holdout Data (March 2019) ---
+2025-10-11 11:13:47,734 [INFO] Processing features using unified interpolation for all dimensions...
+2025-10-11 11:13:47,735 [INFO]    - Interpolating 'surf_el' to target grid...
+2025-10-11 11:13:47,885 [INFO]      -> Final aligned shape for 'surf_el': (248, 128, 78)
+2025-10-11 11:13:47,885 [INFO]    - Selecting surface level for 'salinity'
+2025-10-11 11:13:47,886 [INFO]    - Interpolating 'salinity' to target grid...
+2025-10-11 11:13:48,352 [INFO]      -> Final aligned shape for 'salinity': (248, 128, 78)
+2025-10-11 11:13:48,354 [INFO]    - Selecting surface level for 'water_temp'
+2025-10-11 11:13:48,354 [INFO]    - Interpolating 'water_temp' to target grid...
+2025-10-11 11:13:48,879 [INFO]      -> Final aligned shape for 'water_temp': (248, 128, 78)
+2025-10-11 11:13:48,879 [INFO]    - Selecting surface level for 'water_u'
+2025-10-11 11:13:48,879 [INFO]    - Interpolating 'water_u' to target grid...
+2025-10-11 11:13:49,406 [INFO]      -> Final aligned shape for 'water_u': (248, 128, 78)
+2025-10-11 11:13:49,407 [INFO]    - Selecting surface level for 'water_v'
+2025-10-11 11:13:49,407 [INFO]    - Interpolating 'water_v' to target grid...
+2025-10-11 11:13:49,930 [INFO]      -> Final aligned shape for 'water_v': (248, 128, 78)
+2025-10-11 11:13:49,932 [INFO]    - Standardizing coordinate names for 'tp'
+2025-10-11 11:13:49,932 [INFO]    - Interpolating 'tp' to target grid...
+2025-10-11 11:13:50,052 [INFO]      -> Final aligned shape for 'tp': (248, 128, 78)
+2025-10-11 11:13:50,052 [INFO]    - Standardizing coordinate names for 'u10'
+2025-10-11 11:13:50,053 [INFO]    - Interpolating 'u10' to target grid...
+2025-10-11 11:13:50,145 [INFO]      -> Final aligned shape for 'u10': (248, 128, 78)
+2025-10-11 11:13:50,146 [INFO]    - Standardizing coordinate names for 'v10'
+2025-10-11 11:13:50,146 [INFO]    - Interpolating 'v10' to target grid...
+2025-10-11 11:13:50,238 [INFO]      -> Final aligned shape for 'v10': (248, 128, 78)
+2025-10-11 11:13:53,111 [INFO] Final Test Performance Metrics:
+2025-10-11 11:13:53,111 [INFO] {
+  "water_u": {
+    "RMSE": 0.19448219239711761,
+    "MAE": 0.1237262412905693
+  },
+  "water_v": {
+    "RMSE": 0.21217072010040283,
+    "MAE": 0.13481606543064117
+  }
+}
+2025-10-11 11:13:53,115 [INFO] 
+Main process completed.
