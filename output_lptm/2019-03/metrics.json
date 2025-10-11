@@ -1,0 +1,20 @@
+{
+  "mean_velocity_difference_all": 0.2672971487045288,
+  "mean_position_distance": 0.09265547612864436,
+  "median_position_distance": 0.08486436433671433,
+  "rmsd_position_distance": 0.11122523151140078,
+  "adjusted_mpd": 0.31170317642420303,
+  "frechet_distance": 0.17650351930817454,
+  "dtw_distance": 23.932084475109594,
+  "mean_velocity_real": 0.3346347212791443,
+  "std_velocity_real": 0.23292651772499084,
+  "mean_velocity_pred": 0.2876097559928894,
+  "std_velocity_pred": 0.18568246066570282,
+  "velocity_metrics_visited": {
+    "mae": 0.04942602291703224,
+    "rmse": 0.05829450488090515,
+    "mape": 114.07548522949219,
+    "mse": 0.004296361468732357,
+    "max_error": 0.12538790702819824
+  }
+}
